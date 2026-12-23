@@ -1,1 +1,1 @@
-
+print("Amulya")
