@@ -1,1 +1,1 @@
-print("Amulya")
+print("Amuly ta")
